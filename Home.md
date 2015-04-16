@@ -8,8 +8,8 @@ The goal of this project is to create an open-source watch timing analyzer which
 ## Roadmap
 Below is a summary of the development plan for this project 
 
-1 Proof of concept for timing analyzer algorithm **done**
-2 Select way of plotting everything **done** *QCustomPlot Selected*
-4 Write an application which reads audio input and writes it to an array which could be further analyzed
-5 Convert MATLAB analysis script to C++ and integrate with audio input code
-6 Create user interface
+1. Proof of concept for timing analyzer algorithm **done**
+2. Select way of plotting everything **done** *QCustomPlot Selected*
+3. Write an application which reads audio input and writes it to an array which could be further analyzed
+4. Convert MATLAB analysis script to C++ and integrate with audio input code
+5. Create user interface
