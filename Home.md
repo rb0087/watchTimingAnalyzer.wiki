@@ -7,6 +7,7 @@ The goal of this project is to create an open-source watch timing analyzer which
 
 ## Roadmap
 Below is a summary of the development plan for this project 
+
 1 Proof of concept for timing analyzer algorithm **done**
 2 Select way of plotting everything **done** *QCustomPlot Selected*
 4 Write an application which reads audio input and writes it to an array which could be further analyzed
